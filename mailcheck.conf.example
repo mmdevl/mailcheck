@@ -1,0 +1,24 @@
+[mail]
+
+from = monitor@example.org
+to = inbox@example.net
+
+smtp_host = smtp.example.org
+smtp_port = 587
+# smtp_ssl = true    # use SMTP_SSL (port 465); omit or false for STARTTLS (port 587)
+# smtp_local = true  # use local MTA via sendmail binary (ssmtp, msmtp, postfix, …)
+# sendmail_path = /usr/sbin/sendmail  # default
+smtp_user = monitor@example.org
+smtp_password = secret
+
+imap_host = imap.example.net
+imap_port = 993
+imap_user = inbox@example.net
+imap_password = secret
+
+imap_folder = INBOX
+
+timeout = 300
+interval = 10
+
+move_to = Trash
